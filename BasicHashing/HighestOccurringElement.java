@@ -1,4 +1,4 @@
-package BasicArray;
+package BasicHashing;
 import java.util.*;
 
 public class HighestOccurringElement {
